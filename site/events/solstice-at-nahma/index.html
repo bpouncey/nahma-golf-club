@@ -494,6 +494,20 @@
       padding-inline: 12px;
     }
   }
+  /* Review round 1 */
+  .sol-hero .h-display + .body-lg { margin-top: 8px; font-size: 16px; }
+  .sol-hero .sol-pitch + .body-lg { margin-top: 4px; }
+  @media (max-width: 640px) {
+    .nav__inner { gap: 12px; }
+    .nav .logo__mark { font-size: clamp(12px, 4vw, 16px); letter-spacing: 0.12em; }
+    .nav .btn--nav-primary { padding-inline: 12px; }
+    .sol-hero .overline::before,
+    .sol-hero .overline::after { width: 20px; }
+  }
+  @media (max-width: 360px) {
+    .sol-hero .overline::before,
+    .sol-hero .overline::after { display: none; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -723,7 +737,7 @@
       <div class="overline overline--dark">Interest list</div>
       <h2 class="h2" id="sol-signup-title">Be first to know when registration opens</h2>
       <p class="body-lg">
-        We’ll email you about the weekend and let you know when you can enter The Nahma 90.
+        We’ll email you about the weekend and let you know when you can enter The&nbsp;Nahma&nbsp;90.
       </p>
       <p>Joining the list doesn’t reserve a spot. No payment or commitment required.</p>
     </div>
