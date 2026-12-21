@@ -745,7 +745,7 @@
       <form
         name="solstice-interest"
         method="POST"
-        action="/success/"
+        action="/events/solstice-at-nahma/thanks/"
         data-netlify="true"
         netlify-honeypot="bot-field"
         aria-label="Solstice at Nahma interest list"
@@ -912,7 +912,7 @@
     if (ref) refInput.value = ref.slice(0, 64);
   } catch (e) {}
 
-  // Without fetch, let the native POST go to Netlify and its /success/ page.
+  // Without fetch, let the native POST go to Netlify and the Solstice thanks page.
   if (typeof window.fetch !== 'function' || typeof window.FormData !== 'function' ||
       typeof window.URLSearchParams !== 'function') return;
 
