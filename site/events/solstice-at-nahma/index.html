@@ -151,6 +151,21 @@
   .crumbs__inner .sep     { color: var(--color-cream-dark); display: inline-block; }
   .crumbs__inner .here    { color: var(--color-dark); }
 
+  /* The critical rules above sit after the main.css link, so they override
+     main.css's shared breakpoints. Restate those breakpoints here. */
+  @media (max-width: 1100px) {
+    :root { --pad-x: 40px; }
+    .nav__inner  { gap: 20px; }
+    .nav__links  { gap: 22px; }
+    .nav__links a { font-size: 14px; }
+  }
+  @media (max-width: 820px) {
+    .nav__links { display: none; }
+  }
+  @media (max-width: 640px) {
+    :root { --pad-x: 20px; }
+  }
+
   /* Duplicated from main.css so the honeypot stays hidden and the hero holds its layout before main.css loads */
   .hidden { display: none; }
   .wrap   { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad-x); }
